@@ -1,0 +1,64 @@
+{
+  "storyKey": "SDLC-580",
+  "fixRunId": "fix_ad6cebdcaa",
+  "verdict": "Fixed",
+  "summary": "The services have been updated to include validation for user errors and input as per the acceptance criteria.",
+  "services": [
+    {
+      "id": "marketplace",
+      "name": "Marketplace",
+      "method": "POST",
+      "path": "/bt/marketplace/status-callback-service/v1/status/tmf622/{id}",
+      "file": "generated/sdlc-580/marketplace_handler.py"
+    },
+    {
+      "id": "apigee",
+      "name": "APIGEE",
+      "method": "POST",
+      "path": "/bt-business/v65/vlocity-accounts/premises",
+      "file": "generated/sdlc-580/apigee_handler.py"
+    },
+    {
+      "id": "scs",
+      "name": "SCS",
+      "method": "POST",
+      "path": "/tmf/productordermanagement/v4/productorder/notification",
+      "file": "generated/sdlc-580/scs_handler.py"
+    },
+    {
+      "id": "vlocity",
+      "name": "Vlocity (CPQ/COM)",
+      "method": "POST",
+      "path": "/services/data/v65.0/sobjects/vlocity_cmt__Premises__c",
+      "file": "generated/sdlc-580/vlocity_handler.py"
+    },
+    {
+      "id": "argon2",
+      "name": "Argon 2.0",
+      "method": "POST",
+      "path": "/v1/discount-service/cart-discount/",
+      "file": "generated/sdlc-580/argon2_handler.py"
+    },
+    {
+      "id": "aqs",
+      "name": "Domain Services (Geographic Address)",
+      "method": "GET",
+      "path": "/common/geographicAddressManagement/v1/geographicAddress",
+      "file": "generated/sdlc-580/aqs_handler.py"
+    },
+    {
+      "id": "smartcomms",
+      "name": "Smartcomms",
+      "method": "POST",
+      "path": "/one/oauth2/api/v8/job/generateDocument",
+      "file": "generated/sdlc-580/smartcomms_handler.py"
+    },
+    {
+      "id": "salesmotion",
+      "name": "Salesmotion",
+      "method": "POST",
+      "path": "/services/apexrest/vlocity_cmt/v1/integrationprocedure/BT_GetCSADetails",
+      "file": "generated/sdlc-580/salesmotion_handler.py"
+    }
+  ]
+}
