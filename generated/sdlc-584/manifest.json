@@ -1,0 +1,22 @@
+{
+  "storyKey": "SDLC-584",
+  "fixRunId": "fix_b1d18a2694",
+  "verdict": "Fixed",
+  "summary": "Error handling has been implemented for both services to manage invalid order IDs and discount codes.",
+  "services": [
+    {
+      "id": "marketplace",
+      "name": "Marketplace",
+      "method": "POST",
+      "path": "/bt/marketplace/status-callback-service/v1/status/tmf622/{id}",
+      "file": "generated/sdlc-584/marketplace_handler.py"
+    },
+    {
+      "id": "argon2",
+      "name": "Argon 2.0",
+      "method": "POST",
+      "path": "/v1/discount-service/cart-discount/",
+      "file": "generated/sdlc-584/argon2_handler.py"
+    }
+  ]
+}
