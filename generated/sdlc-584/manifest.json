@@ -1,0 +1,80 @@
+{
+  "storyKey": "SDLC-584",
+  "fixRunId": "fix_41dd94620e",
+  "verdict": "Fixed",
+  "summary": "",
+  "services": [
+    {
+      "id": "marketplace",
+      "name": "Marketplace",
+      "method": "POST",
+      "path": "/bt/marketplace/status-callback-service/v1/status/tmf622/{id}",
+      "action": "create",
+      "language": "Python",
+      "file": "status_callback_service.py"
+    },
+    {
+      "id": "apigee",
+      "name": "APIGEE",
+      "method": "GET",
+      "path": "/bt-business/v3/vlocity-catalogs/catalogs/{catalogcode}/offers",
+      "action": "create",
+      "language": "Python",
+      "file": "get_offers_by_catalogue.py"
+    },
+    {
+      "id": "scs",
+      "name": "SCS",
+      "method": "PATCH",
+      "path": "/tmf/productordermanagement/v5/productOrder/{id}",
+      "action": "create",
+      "language": "Python",
+      "file": "submit_order.py"
+    },
+    {
+      "id": "vlocity",
+      "name": "Vlocity (CPQ/COM)",
+      "method": "GET",
+      "path": "/services/apexrest/vlocity_cmt/v3/catalogs/{Catalog_Code}/offers",
+      "action": "create",
+      "language": "Python",
+      "file": "get_offers_by_catalogue.py"
+    },
+    {
+      "id": "argon2",
+      "name": "Argon 2.0",
+      "method": "POST",
+      "path": "/v1/discount-service/cart-discount/",
+      "action": "create",
+      "language": "Python",
+      "file": "cart_discount.py"
+    },
+    {
+      "id": "aqs",
+      "name": "Domain Services (Geographic Address)",
+      "method": "GET",
+      "path": "/common/geographicAddressManagement/v1/geographicAddress",
+      "action": "create",
+      "language": "Python",
+      "file": "geographic_address_management.py"
+    },
+    {
+      "id": "smartcomms",
+      "name": "Smartcomms",
+      "method": "POST",
+      "path": "/one/oauth2/api/v8/job/generateDocument",
+      "action": "create",
+      "language": "Python",
+      "file": "generate_contract_document.py"
+    },
+    {
+      "id": "salesmotion",
+      "name": "Salesmotion",
+      "method": "POST",
+      "path": "/services/apexrest/vlocity_cmt/v1/integrationprocedure/BT_GetCSADetails",
+      "action": "create",
+      "language": "Python",
+      "file": "get_cs_a_details.py"
+    }
+  ]
+}
